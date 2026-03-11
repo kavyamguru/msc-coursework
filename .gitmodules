@@ -1,0 +1,27 @@
+[submodule "BioDB_SQL_API_Project"]
+	path = BioDB_SQL_API_Project
+	url = https://github.com/kavyamguru/BioDB_SQL_API_Project.git
+[submodule "RNAseq_Isl1_Knockout"]
+	path = RNAseq_Isl1_Knockout
+	url = https://github.com/kavyamguru/RNAseq_Isl1_Knockout.git
+[submodule "NGS_Genomics_Workflow"]
+	path = NGS_Genomics_Workflow
+	url = https://github.com/kavyamguru/NGS_Genomics_Workflow.git
+[submodule "MachineLearning_Microbiome"]
+	path = MachineLearning_Microbiome
+	url = https://github.com/kavyamguru/MachineLearning_Microbiome.git
+[submodule "Systems_Biology_Models"]
+	path = Systems_Biology_Models
+	url = https://github.com/kavyamguru/Systems_Biology_Models.git
+[submodule "R_DataScience_Bioinformatics"]
+	path = R_DataScience_Bioinformatics
+	url = https://github.com/kavyamguru/R_DataScience_Bioinformatics.git
+[submodule "Web_Bioinformatics_Tool"]
+	path = Web_Bioinformatics_Tool
+	url = https://github.com/kavyamguru/Web_Bioinformatics_Tool.git
+[submodule "BPSM_Scripting_Tools"]
+	path = BPSM_Scripting_Tools
+	url = https://github.com/kavyamguru/BPSM_Scripting_Tools.git
+[submodule "kavyamguru"]
+	path = kavyamguru
+	url = https://github.com/kavyamguru/kavyamguru.git
