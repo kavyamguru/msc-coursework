@@ -1,0 +1,456 @@
+/* =============================
+   Reset & Base Styles
+============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #002b4e;
+}
+
+/* =============================
+   Navigation Bar
+============================= */
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background-color: #003366; /* Navy blue */
+  border-bottom: 2px solid #002b5e;
+}
+
+/* --- Left-side Nav Links --- */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #a4d1ff; /* Lighter blue on hover */
+}
+
+/* --- Right-side Login/Register --- */
+.login-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buttons for Login/Register */
+.login-btn {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #003366;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.login-btn:hover {
+  background-color: #f0f4ff;
+  color: #001d3d;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+/* =============================
+   Main Container & Centered Form
+============================= */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 120px); /* Adjust for nav + footer */
+}
+
+.centered-form {
+  width: 100%;
+  max-width: 500px;
+  background-color: #ffffff;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0, 94, 184, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.centered-form h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #002b4e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.centered-form label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  margin: 20px 0 8px;
+}
+
+.centered-form input[type="text"],
+.centered-form textarea,
+.centered-form select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #cce0f5;
+  border-radius: 6px;
+  background-color: #f1f8ff;
+  font-size: 1rem;
+}
+
+.centered-form input[type="file"] {
+  font-size: 0.95rem;
+  color: #002b4e;
+}
+
+.centered-form input[type="submit"] {
+  margin-top: 20px;
+  background-color: #0077cc;
+  color: #fff;
+  padding: 10px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.centered-form input[type="submit"]:hover {
+  background-color: #005fa3;
+}
+
+/* =============================
+   Results Page Styling
+============================= */
+.result-details {
+  max-width: 960px;
+  margin: 30px auto 10px;
+  padding: 0 20px;
+}
+
+.result-details h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #003366;
+}
+
+.result-details p {
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: #222;
+}
+
+/* FASTA Section */
+.fasta-section {
+  max-width: 960px;
+  margin: 20px auto 40px;
+  background-color: #f9fbff;
+  border: 1px solid #cce0f5;
+  border-radius: 8px;
+  padding: 20px 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 50, 0.05);
+}
+
+.fasta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.fasta-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #003366;
+}
+
+/* FASTA Display */
+.fasta-box {
+  max-height: 600px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  background-color: #ffffff;
+  border: 1px solid #ddeeff;
+  border-radius: 6px;
+  padding: 10px 15px;
+}
+
+.fasta-seq {
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #cce0f5;
+}
+
+/* Show More Button */
+#show-more-btn {
+  margin: 20px auto 0;
+  display: block;
+  padding: 10px 24px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#show-more-btn:hover {
+  background-color: #005fa3;
+}
+
+/* =============================
+   Alignment Feature Styling
+============================= */
+.alignment-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  background-color: #f9fbff;
+  border: 1px solid #cce0f5;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 50, 100, 0.05);
+}
+
+.alignment-container h1 {
+  font-size: 2rem;
+  color: #003366;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.alignment-container p {
+  margin-bottom: 25px;
+  font-size: 1rem;
+  color: #002244;
+}
+
+/* Tabs */
+.tab-buttons {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #e6f0ff;
+  color: #003366;
+  font-weight: bold;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+  margin-right: 10px;
+  border-bottom: 2px solid transparent;
+  transition: background-color 0.3s;
+}
+
+.tab-buttons button.active {
+  background-color: #0077cc;
+  color: white;
+  border-bottom: 2px solid #004080;
+}
+
+.tab-content {
+  display: none;
+  margin-top: 20px;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* =============================
+   Download Button & Dropdown
+============================= */
+/* Download dropdown styling */
+.dropdown-download {
+  position: relative;
+  display: inline-block;
+}
+
+.download-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background-color: white;
+  min-width: 160px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.dropdown-content.show {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-content a {
+  padding: 10px;
+  text-decoration: none;
+  color: #007bff;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+/* =============================
+   Additional General Styles
+============================= */
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.job-info {
+  font-weight: bold;
+  color: #002244;
+  margin-bottom: 20px;
+}
+
+.motifs-container {
+  background-color: #eef5ff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #cce0f5;
+  margin-bottom: 20px;
+  position: relative;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.motifs-container pre {
+  background: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  overflow-x: auto;
+}
+
+/* Fixed Download Button */
+.download-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 10px 20px;
+  background-color: #4285f4;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+  transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+  background-color: #3367d6;
+}
+
+/* Results Table */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.results-table th,
+.results-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.results-table th {
+  background-color: #007BFF;
+  color: white;
+}
+
+.results-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.motif-highlight {
+  font-weight: bold;
+  color: #d9534f;
+  background-color: #f8d7da;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+/* =============================
+   Responsive Design
+============================= */
+@media (max-width: 600px) {
+  .results-table th,
+  .results-table td {
+    padding: 8px;
+  }
+  
+  .download-btn {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .dropdown-content {
+    min-width: 100%;
+  }
+}
+
